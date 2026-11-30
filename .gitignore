@@ -1,0 +1,13 @@
+# Credenciales y variables locales
+.env
+
+# Plugin comercial con licencia (subir directo por scp o wp-admin; no publicar en Git público)
+elementor-pro*.zip
+
+# Capturas y entregables académicos locales
+assets/capturas/
+Proyecto_Final_*
+Estrategia de Marca Personal FK OFF D.pdf
+DOCUMENTO_GUIA_PROYECTO.md
+SPEECH_VIDEO_DeLoera_Reynaldo.md
+*.log

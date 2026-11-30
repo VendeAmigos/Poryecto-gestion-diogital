@@ -1,0 +1,12 @@
+# Opción A: Si Caddy corre instalado directo en el servidor Vultr (systemd)
+fkoffd.afotica.com {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:8085
+}
+
+# Opción B: Si Caddy corre dentro de Docker, conecta el servicio wordpress
+# a la red de Caddy y usa el nombre del contenedor:
+# fkoffd.afotica.com {
+#     encode zstd gzip
+#     reverse_proxy fkoffd-wordpress:80
+# }

@@ -1,0 +1,514 @@
+{
+  "content": [
+    {
+      "id": "fknav01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#0A0B0D",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "fknav02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap\" rel=\"stylesheet\"><style>:root{--fk-red:#D9141C;--fk-crimson:#B80000;--fk-mint:#9AF5EC;--fk-teal:#5ED2C6;--fk-ink:#0A0B0D;--fk-paper:#EAE5DC;}html{scroll-behavior:smooth;background:#0A0B0D;}body{font-family:'Space Grotesk',system-ui,sans-serif;background:#0A0B0D;color:#111;overflow-x:hidden;}.fk-mono{font-family:'Space Mono',ui-monospace,monospace;}.fk-disp{font-family:'Anton','Impact','Arial Narrow',sans-serif;letter-spacing:-0.02em;text-transform:uppercase;}.fk-topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 32px;background:#0A0B0D;border-bottom:2px solid var(--fk-red);position:sticky;top:0;z-index:999;flex-wrap:wrap;gap:12px;}.fk-nav-links{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:13px;font-family:'Space Mono',monospace;text-transform:uppercase;}.fk-nav-links a{color:#EAE5DC;text-decoration:none;transition:color .2s;}.fk-nav-links a:hover{color:var(--fk-mint);}.fk-nav-cta{background:var(--fk-red);color:#FFF!important;padding:8px 16px;border:1px solid var(--fk-mint);box-shadow:3px 3px 0 var(--fk-mint);font-weight:700;}.fk-poster-stage{position:relative;min-height:840px;background:radial-gradient(circle at 50% 42%,#EE1D26 0%,#C91018 62%,#7D080D 100%);overflow:hidden;perspective:1400px;padding:34px 28px 54px;border-bottom:4px solid #0A0B0D;}.fk-halftone{position:absolute;inset:0;background-image:radial-gradient(rgba(10,11,13,0.3) 1.35px,transparent 1.35px);background-size:7px 7px;opacity:0.42;pointer-events:none;}.fk-grid-3d{position:absolute;left:-20%;right:-20%;bottom:-140px;height:420px;background-image:linear-gradient(to right,rgba(154,245,236,0.22) 1px,transparent 1px),linear-gradient(to bottom,rgba(154,245,236,0.22) 1px,transparent 1px);background-size:52px 52px;transform:rotateX(74deg);transform-origin:center bottom;animation:fkGridMove 9s linear infinite;pointer-events:none;mask-image:linear-gradient(to top,rgba(0,0,0,0.9),transparent 90%);}@keyframes fkGridMove{0%{background-position:0 0;}100%{background-position:0 52px;}}.fk-3d-scene{position:relative;max-width:1220px;margin:0 auto;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform 0.14s ease-out;}.fk-hud-top{display:flex;justify-content:space-between;align-items:center;color:#FFF;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;transform:translateZ(42px);margin-bottom:8px;}.fk-stars{color:var(--fk-mint);font-size:18px;letter-spacing:8px;text-shadow:0 0 14px rgba(154,245,236,0.55);}.fk-giant-type{position:relative;z-index:2;text-align:center;font-family:'Anton','Impact',sans-serif;font-size:clamp(4.4rem,15.5vw,13.8rem);line-height:0.86;color:var(--fk-mint);text-transform:uppercase;letter-spacing:-0.025em;user-select:none;transform:translateZ(24px);text-shadow:0 10px 0 rgba(10,11,13,0.34),0 28px 50px rgba(0,0,0,0.45);margin:14px 0 0;}.fk-hero-center{position:relative;z-index:4;display:grid;grid-template-columns:260px 1fr 270px;align-items:center;gap:20px;margin-top:-90px;transform-style:preserve-3d;}.fk-hud-col{color:#FFF;font-family:'Space Mono',monospace;font-size:11px;line-height:1.55;transform:translateZ(52px);}.fk-hud-box{border:1px solid rgba(255,255,255,0.65);background:rgba(10,11,13,0.42);backdrop-filter:blur(4px);padding:12px 14px;margin-bottom:14px;}.fk-pill-hud{display:inline-block;border:1px solid var(--fk-mint);color:var(--fk-mint);padding:3px 10px;border-radius:999px;font-weight:700;font-size:10px;letter-spacing:0.14em;margin-bottom:10px;}.fk-cutout-wrap{position:relative;display:flex;justify-content:center;align-items:center;transform:translateZ(105px);transform-style:preserve-3d;}.fk-cutout-img{width:100%;max-width:460px;height:auto;display:block;filter:drop-shadow(0 30px 42px rgba(0,0,0,0.72)) drop-shadow(-8px 0 18px rgba(154,245,236,0.28));animation:fkFloat3d 5.5s ease-in-out infinite;transform-origin:center bottom;}@keyframes fkFloat3d{0%,100%{transform:translateY(0px) rotateZ(-1deg);}50%{transform:translateY(-14px) rotateZ(1deg);}}.fk-cube-stage{width:110px;height:110px;perspective:700px;margin:18px auto 10px;}.fk-cube{width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:fkCubeSpin 12s linear infinite;}.fk-cube:hover{animation-play-state:paused;}.fk-cube-face{position:absolute;width:110px;height:110px;border:1.5px solid var(--fk-mint);background:rgba(10,11,13,0.72);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;font-family:'Anton',sans-serif;font-size:24px;color:var(--fk-mint);letter-spacing:0.06em;box-shadow:inset 0 0 18px rgba(217,20,28,0.45);}.fk-f1{transform:translateZ(55px);}.fk-f2{transform:rotateY(180deg) translateZ(55px);}.fk-f3{transform:rotateY(90deg) translateZ(55px);color:#FFF;}.fk-f4{transform:rotateY(-90deg) translateZ(55px);color:#FFF;}.fk-f5{transform:rotateX(90deg) translateZ(55px);border-color:var(--fk-red);color:#FF6B6B;}.fk-f6{transform:rotateX(-90deg) translateZ(55px);border-color:var(--fk-red);color:#FF6B6B;}@keyframes fkCubeSpin{0%{transform:rotateX(-18deg) rotateY(0deg);}100%{transform:rotateX(-18deg) rotateY(360deg);}}.fk-hero-dock{position:relative;z-index:6;max-width:1160px;margin:-18px auto 0;background:rgba(10,11,13,0.92);border:2px solid var(--fk-mint);box-shadow:10px 10px 0 #0A0B0D;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;transform:translateZ(75px);}.fk-btn-acid{display:inline-block;background:var(--fk-mint);color:#0A0B0D!important;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;text-transform:uppercase;padding:12px 22px;text-decoration:none;border:2px solid #0A0B0D;box-shadow:4px 4px 0 var(--fk-red);transition:transform .15s;}.fk-btn-acid:hover{transform:translate(-2px,-2px);}.fk-btn-ghost{display:inline-block;background:transparent;color:#FFF!important;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;text-transform:uppercase;padding:12px 22px;text-decoration:none;border:1.5px solid #EAE5DC;}.fk-marquee-wrap{background:#0A0B0D;border-top:2px solid var(--fk-mint);border-bottom:2px solid var(--fk-red);overflow:hidden;white-space:nowrap;padding:12px 0;}.fk-marquee-track{display:inline-block;animation:fkMarquee 22s linear infinite;font-family:'Space Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.16em;color:var(--fk-mint);text-transform:uppercase;}@keyframes fkMarquee{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}.fk-tilt-card{transform-style:preserve-3d;transition:transform .18s ease,box-shadow .18s ease;position:relative;will-change:transform;}.fk-tilt-card .fk-pop{transform:translateZ(32px);}.fk-tilt-card:hover{box-shadow:10px 10px 0 var(--fk-red) !important;}.fk-riso-frame{position:relative;background:#101214;padding:14px;border:2px solid #0A0B0D;box-shadow:12px 12px 0 var(--fk-red);transform-style:preserve-3d;}.fk-riso-badge{position:absolute;top:-14px;right:18px;background:var(--fk-red);color:#FFF;padding:6px 12px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;border:2px solid #0A0B0D;transform:translateZ(40px);}.fk-wireglobe{width:46px;height:46px;animation:fkSpinSlow 14s linear infinite;}@keyframes fkSpinSlow{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@media(max-width:960px){.fk-hero-center{grid-template-columns:1fr;margin-top:-20px;text-align:center;}.fk-hud-col{order:2;}.fk-cutout-wrap{order:1;}.fk-mobile-stack{flex-direction:column !important;}.fk-mobile-stack > *{width:100% !important;}}</style><header class=\"fk-topbar\"><div style=\"display:flex;align-items:center;gap:12px;\"><span style=\"width:12px;height:12px;border-radius:999px;background:#D9141C;display:inline-block;box-shadow:0 0 12px #D9141C;\"></span><span class=\"fk-disp\" style=\"color:#FFF;font-size:22px;letter-spacing:0.06em;\">FK OFF D</span><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;\">// AFÓTICA</span></div><nav class=\"fk-nav-links\"><a href=\"#manifiesto\">Manifiesto</a><a href=\"#servicios\">Servicios 3D</a><a href=\"#portafolio\">Exhibición</a><a href=\"#valores\">Soberanía</a><a href=\"#contacto\" class=\"fk-nav-cta\">Diagnóstico</a></nav></header>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "fkhero01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "fkhero02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<section class=\"fk-poster-stage\" id=\"fk-hero-stage\"><div class=\"fk-halftone\"></div><div class=\"fk-grid-3d\"></div><div class=\"fk-3d-scene\" id=\"fk-hero-scene\"><div class=\"fk-hud-top\"><span>LAST FRICTION</span><span class=\"fk-stars\">✦ ✦ ✦</span><span>SOBERANÍA DIGITAL</span><span>2026 // AGS</span></div><h1 class=\"fk-giant-type\">FK OFF D</h1><div class=\"fk-hero-center\"><div class=\"fk-hud-col\"><div class=\"fk-hud-box\"><span class=\"fk-pill-hud\">NO TEMPLATE DOGMA ••●</span><p style=\"margin:0;font-size:11px;\">FRONT-END KNOWLEDGE OVER FRICTION, FALSEHOOD &amp; DOGMA. ARQUITECTURA A MEDIDA PARA ARTISTAS VISUALES, ILUSTRADORES Y ESCULTORES.</p></div><div style=\"display:flex;align-items:center;gap:14px;justify-content:flex-start;flex-wrap:wrap;\"><div style=\"writing-mode:vertical-rl;transform:rotate(180deg);border:1px solid #9AF5EC;padding:6px 4px;color:#9AF5EC;font-weight:700;font-size:14px;\">2026</div><svg class=\"fk-wireglobe\" viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"#9AF5EC\" stroke-width=\"2\"><circle cx=\"32\" cy=\"32\" r=\"28\"/><ellipse cx=\"32\" cy=\"32\" rx=\"13\" ry=\"28\"/><line x1=\"4\" y1=\"32\" x2=\"60\" y2=\"32\"/><line x1=\"10\" y1=\"16\" x2=\"54\" y2=\"16\"/><line x1=\"10\" y1=\"48\" x2=\"54\" y2=\"48\"/></svg><div style=\"font-size:10px;color:#EAE5DC;\">NO DEPENDAS<br/>DEL ALGORITMO<br/><strong style=\"color:#9AF5EC;\">→ → →</strong></div></div></div><div class=\"fk-cutout-wrap\"><img class=\"fk-cutout-img\" src=\"{{FKOFFD_IMG_CHROME}}\" alt=\"Escultura Cromo 3D FK OFF D\" /></div><div class=\"fk-hud-col\"><div class=\"fk-cube-stage\" title=\"Cubo 3D CSS Interactivo\"><div class=\"fk-cube\"><div class=\"fk-cube-face fk-f1\">FK OFF</div><div class=\"fk-cube-face fk-f2\">RED DOT</div><div class=\"fk-cube-face fk-f3\">3D</div><div class=\"fk-cube-face fk-f4\">UI/UX</div><div class=\"fk-cube-face fk-f5\">VPS</div><div class=\"fk-cube-face fk-f6\">ADS</div></div></div><div class=\"fk-hud-box\" style=\"border-color:#9AF5EC;\"><div style=\"display:flex;justify-content:space-between;border-bottom:1px solid rgba(154,245,236,0.4);padding-bottom:6px;margin-bottom:6px;\"><span>AFÓTICA</span><span style=\"color:#9AF5EC;\">V.04 // 3D</span></div><div style=\"display:flex;align-items:center;gap:12px;\"><img src=\"/wp-content/uploads/fkoffd-logo.svg\" alt=\"Emblema FK OFF D\" style=\"width:62px;height:62px;object-fit:cover;object-position:50% 43%;background:#FFF;border-radius:4px;border:2px solid #9AF5EC;\" /><div><strong style=\"color:#FFF;display:block;\">DANIEL DE LOERA</strong><span style=\"color:#9AF5EC;font-size:10px;\">UI/UX &amp; FRONT-END • FKOFFD.COM</span></div></div></div></div></div><div class=\"fk-hero-dock\"><div style=\"max-width:640px;\"><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;letter-spacing:0.14em;\">[ PROPUESTA DE VALOR ]</span><p style=\"color:#EAE5DC;margin:6px 0 0;font-size:15px;line-height:1.55;\">Diseño tu identidad visual y desarrollo plataformas web a medida con soporte <strong>3D en Blender</strong>, arquitectura veloz y campañas en <strong>Meta Ads</strong> para que vendas tu obra sin intermediarios.</p></div><div style=\"display:flex;gap:14px;flex-wrap:wrap;\"><a href=\"#contacto\" class=\"fk-btn-acid\">Potenciar mi obra</a><a href=\"#portafolio\" class=\"fk-btn-ghost\">Explorar 3D &amp; Prints</a></div></div></div></section><div class=\"fk-marquee-wrap\"><div class=\"fk-marquee-track\">FRONT-END ARCHITECTURE ✦ BRANDING ESTRATÉGICO ✦ BLENDER 3D 360° ✦ META ADS &amp; ROAS ✦ SOBERANÍA DIGITAL ✦ RED DOT #B80000 ✦ FK OFF D × AFÓTICA ✦&nbsp;FRONT-END ARCHITECTURE ✦ BRANDING ESTRATÉGICO ✦ BLENDER 3D 360° ✦ META ADS &amp; ROAS ✦ SOBERANÍA DIGITAL ✦ RED DOT #B80000 ✦ FK OFF D × AFÓTICA ✦&nbsp;</div></div>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "fkman01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#EAE5DC",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "28",
+          "bottom": "76",
+          "left": "28",
+          "isLinked": false
+        },
+        "_element_id": "manifiesto"
+      },
+      "elements": [
+        {
+          "id": "fkman02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div style=\"max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:44px;align-items:center;\"><div class=\"fk-tilt-card fk-riso-frame\" data-tilt=\"12\"><span class=\"fk-riso-badge\">EDICIÓN RISO // RED DOT</span><img class=\"fk-pop\" src=\"{{FKOFFD_IMG_RISO}}\" alt=\"Póster Risografía FK OFF D\" style=\"width:100%;display:block;border:1px solid #0A0B0D;\" /><div class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;padding-top:12px;display:flex;justify-content:space-between;\"><span>«IF I DON'T KNOW IT, I RESEARCH IT»</span><span>#D9141C</span></div></div><div><span class=\"fk-mono\" style=\"background:#0A0B0D;color:#9AF5EC;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:0.14em;\">01 // EL CÓDIGO RED DOT</span><h2 class=\"fk-disp\" style=\"font-size:clamp(2.2rem,4.5vw,3.6rem);line-height:0.95;color:#0A0B0D;margin:14px 0 18px;\">EL PUNTO ROJO DE LAS GALERÍAS EN TU PLATAFORMA</h2><p style=\"color:#27272A;font-size:16px;line-height:1.65;margin:0 0 22px;\">En el mundo del arte, el punto rojo junto a una obra certifica que fue <strong>vendida</strong>. FK OFF D combina ese código comercial con arquitectura Front-End sin plantillas lentas.</p><div style=\"display:grid;gap:14px;\"><div class=\"fk-tilt-card\" data-tilt=\"8\" style=\"background:#FFF;border:2px solid #0A0B0D;padding:18px 20px;box-shadow:6px 6px 0 #0A0B0D;\"><strong class=\"fk-pop\" style=\"display:block;color:#D9141C;font-size:15px;margin-bottom:4px;\">→ Cero dependencia de algoritmos</strong><span style=\"color:#3F3F46;font-size:14px;line-height:1.55;\">Deja atrás los enlaces improvisados y mensajes directos desordenados: vende obra original, prints y comisiones desde tu propio dominio.</span></div><div class=\"fk-tilt-card\" data-tilt=\"8\" style=\"background:#FFF;border:2px solid #0A0B0D;padding:18px 20px;box-shadow:6px 6px 0 #5ED2C6;\"><strong class=\"fk-pop\" style=\"display:block;color:#0A0B0D;font-size:15px;margin-bottom:4px;\">→ Rigor técnico sin protagonismo</strong><span style=\"color:#3F3F46;font-size:14px;line-height:1.55;\">La letra «D» recuerda que el ego del programador jamás debe opacar la identidad plástica de tu obra.</span></div></div></div></div>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "fksrv01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#0A0B0D",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "28",
+          "bottom": "76",
+          "left": "28",
+          "isLinked": false
+        },
+        "_element_id": "servicios"
+      },
+      "elements": [
+        {
+          "id": "fksrv02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div style=\"max-width:1180px;margin:0 auto;\"><div style=\"display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:32px;\"><div><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;letter-spacing:0.16em;\">02 // SERVICIOS DE CICLO COMPLETO</span><h2 class=\"fk-disp\" style=\"color:#FFF;font-size:clamp(2.2rem,4.5vw,3.5rem);margin:8px 0 0;line-height:0.95;\">SISTEMA CREATIVO + INFRAESTRUCTURA 3D</h2></div><span class=\"fk-mono\" style=\"color:#D9141C;border:1px solid #D9141C;padding:6px 12px;font-size:11px;\">TARJETAS CON PERSPECTIVA 3D HOVER</span></div><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;\"><div class=\"fk-tilt-card\" data-tilt=\"14\" style=\"background:#131519;border:1.5px solid #27272A;border-top:4px solid #D9141C;padding:26px;box-shadow:6px 6px 0 #1F2229;\"><span class=\"fk-mono fk-pop\" style=\"color:#9AF5EC;font-size:11px;display:inline-block;\">01 / BRANDING</span><h3 class=\"fk-pop\" style=\"color:#FFF;margin:10px 0;font-size:20px;\">Identidad Estratégica</h3><p style=\"color:#A1A1AA;font-size:14px;line-height:1.6;margin:0;\">Dirección visual en Adobe Creative Cloud, sistemas tipográficos y fotografía comercial de producto para piezas de colección.</p></div><div class=\"fk-tilt-card\" data-tilt=\"14\" style=\"background:#131519;border:1.5px solid #27272A;border-top:4px solid #9AF5EC;padding:26px;box-shadow:6px 6px 0 #1F2229;\"><span class=\"fk-mono fk-pop\" style=\"color:#D9141C;font-size:11px;display:inline-block;\">02 / FRONT-END</span><h3 class=\"fk-pop\" style=\"color:#FFF;margin:10px 0;font-size:20px;\">Plataformas a Medida</h3><p style=\"color:#A1A1AA;font-size:14px;line-height:1.6;margin:0;\">Desarrollo en Astro, Next.js, Tailwind CSS o WordPress optimizado, desplegados en VPS propios con Docker y Cloudflare.</p></div><div class=\"fk-tilt-card\" data-tilt=\"14\" style=\"background:#131519;border:1.5px solid #27272A;border-top:4px solid #D9141C;padding:26px;box-shadow:6px 6px 0 #1F2229;\"><span class=\"fk-mono fk-pop\" style=\"color:#9AF5EC;font-size:11px;display:inline-block;\">03 / BLENDER 3D</span><h3 class=\"fk-pop\" style=\"color:#FFF;margin:10px 0;font-size:20px;\">Visores 360° en Web</h3><p style=\"color:#A1A1AA;font-size:14px;line-height:1.6;margin:0;\">Modelado, rigging y Motion Graphics para inspeccionar esculturas o piezas físicas en 360 grados antes de comprar.</p></div><div class=\"fk-tilt-card\" data-tilt=\"14\" style=\"background:#131519;border:1.5px solid #27272A;border-top:4px solid #9AF5EC;padding:26px;box-shadow:6px 6px 0 #1F2229;\"><span class=\"fk-mono fk-pop\" style=\"color:#D9141C;font-size:11px;display:inline-block;\">04 / CONVERSIÓN</span><h3 class=\"fk-pop\" style=\"color:#FFF;margin:10px 0;font-size:20px;\">Meta Ads &amp; n8n</h3><p style=\"color:#A1A1AA;font-size:14px;line-height:1.6;margin:0;\">Campañas enfocadas a retorno real (ROAS) y flujos automatizados para capturar comisiones nacionales e internacionales.</p></div></div></div>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "fkprt01",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1180
+        },
+        "background_background": "classic",
+        "background_color": "#121316",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "28",
+          "bottom": "72",
+          "left": "28",
+          "isLinked": false
+        },
+        "_element_id": "portafolio"
+      },
+      "elements": [
+        {
+          "id": "fkprt02",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "03 // EXHIBICIÓN TÉCNICA EN PERSPECTIVA 3D",
+            "header_size": "h2",
+            "title_color": "#9AF5EC",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 30
+            },
+            "typography_font_weight": "800"
+          },
+          "elements": []
+        },
+        {
+          "id": "fkprt03",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 28
+            },
+            "padding": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "fk-mobile-stack"
+          },
+          "elements": [
+            {
+              "id": "fkprt04",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "background_background": "classic",
+                "background_color": "#0A0B0D",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#D9141C",
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "22",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "css_classes": "fk-tilt-card"
+              },
+              "elements": [
+                {
+                  "id": "fkimg3d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": 0,
+                      "url": "/wp-content/uploads/fkoffd-showcase-3d.jpg"
+                    },
+                    "image_size": "full",
+                    "caption_source": "custom",
+                    "caption": "Visor Escultórico 360° en Navegador (Blender + Front-End)"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fkprt05",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<h3 style=\"margin:12px 0 6px;font-size:18px;color:#FFFFFF;\">Catálogos Interactivos en 3D</h3><p style=\"margin:0;color:#A1A1AA;font-size:14px;line-height:1.6;\">Inspección en tiempo real para esculturas y piezas únicas antes de concretar compra o comisión internacional.</p>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "fkprt06",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "background_background": "classic",
+                "background_color": "#0A0B0D",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#9AF5EC",
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "22",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "css_classes": "fk-tilt-card"
+              },
+              "elements": [
+                {
+                  "id": "fkimgpr",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": 0,
+                      "url": "/wp-content/uploads/fkoffd-branding-prints.jpg"
+                    },
+                    "image_size": "full",
+                    "caption_source": "custom",
+                    "caption": "Identidad de Estudio, Prints Limitados y Dirección Red Dot"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fkprt07",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<h3 style=\"margin:12px 0 6px;font-size:18px;color:#FFFFFF;\">Sistemas de Venta Directa &amp; Prints</h3><p style=\"margin:0;color:#A1A1AA;font-size:14px;line-height:1.6;\">Branding editorial, fotografía comercial y tiendas propias para artistas plásticos, ilustradores y talleres de tatuaje de autor.</p>"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fkval01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#D9141C",
+        "padding": {
+          "unit": "px",
+          "top": "68",
+          "right": "28",
+          "bottom": "68",
+          "left": "28",
+          "isLinked": false
+        },
+        "_element_id": "valores"
+      },
+      "elements": [
+        {
+          "id": "fkval02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div style=\"max-width:1180px;margin:0 auto;position:relative;\"><div style=\"display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:26px;\"><h2 class=\"fk-disp\" style=\"color:#9AF5EC;font-size:clamp(2.2rem,5vw,3.8rem);margin:0;text-shadow:4px 4px 0 #0A0B0D;\">SOBERANÍA TÉCNICA // SIN INTERMEDIARIOS</h2><span class=\"fk-mono\" style=\"background:#0A0B0D;color:#FFF;padding:6px 12px;font-size:11px;\">CLOUDFLARE + DOCKER + GIT</span></div><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;\"><div class=\"fk-tilt-card\" data-tilt=\"10\" style=\"background:#0A0B0D;color:#FFF;padding:26px;border:2px solid #9AF5EC;box-shadow:8px 8px 0 rgba(10,11,13,0.55);\"><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;\">PILAR 01</span><h3 style=\"color:#FFF;margin:8px 0;\">Soberanía Técnica</h3><p style=\"color:#D4D4D8;margin:0;font-size:14px;line-height:1.6;\">Infraestructura propia con Docker, Git y Cloudflare Registrar sin amarrar tu obra a comisiones ni plantillas cerradas.</p></div><div class=\"fk-tilt-card\" data-tilt=\"10\" style=\"background:#0A0B0D;color:#FFF;padding:26px;border:2px solid #9AF5EC;box-shadow:8px 8px 0 rgba(10,11,13,0.55);\"><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;\">PILAR 02</span><h3 style=\"color:#FFF;margin:8px 0;\">Rigor Autodidacta</h3><p style=\"color:#D4D4D8;margin:0;font-size:14px;line-height:1.6;\">Investigación exhaustiva para resolver requerimientos complejos en UI/UX, Blender 3D, n8n y comercio electrónico.</p></div><div class=\"fk-tilt-card\" data-tilt=\"10\" style=\"background:#0A0B0D;color:#FFF;padding:26px;border:2px solid #9AF5EC;box-shadow:8px 8px 0 rgba(10,11,13,0.55);\"><span class=\"fk-mono\" style=\"color:#9AF5EC;font-size:11px;\">PILAR 03</span><h3 style=\"color:#FFF;margin:8px 0;\">Calidad Empresarial</h3><p style=\"color:#D4D4D8;margin:0;font-size:14px;line-height:1.6;\">Procesos precisos, estructurados y resolutivos orientados a ventas medibles para estudios de arte y tatuaje.</p></div></div></div>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "fkcnt01",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1180
+        },
+        "flex_direction": "row",
+        "flex_gap": {
+          "unit": "px",
+          "size": 40
+        },
+        "background_background": "classic",
+        "background_color": "#EAE5DC",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "32",
+          "bottom": "72",
+          "left": "32",
+          "isLinked": false
+        },
+        "_element_id": "contacto",
+        "css_classes": "fk-mobile-stack"
+      },
+      "elements": [
+        {
+          "id": "fkcnt02",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 45
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14
+            }
+          },
+          "elements": [
+            {
+              "id": "fkcnt03",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "¿Revisamos cómo potenciar el alcance de tu obra?",
+                "header_size": "h2",
+                "title_color": "#0A0B0D"
+              },
+              "elements": []
+            },
+            {
+              "id": "fkcnt04",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#18181B;\"><strong>Reynaldo Daniel de Loera Guerrero</strong><br/>Lic. en Comercio Electrónico (UAA) • UI/UX &amp; Front-End Developer<br/>Estudio: AFÓTICA — Sistemas Web &amp; Branding<br/>Aguascalientes, Ags., México</p><p style=\"color:#18181B;\"><strong>Tel / WhatsApp:</strong> 449 264 3163<br/><strong>LinkedIn:</strong> linkedin.com/in/reynaldo-daniel<br/><strong>Dominio:</strong> fkoffd.com</p>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "fkcnt05",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 55
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": true
+            },
+            "border_color": "#0A0B0D",
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": true
+            },
+            "css_classes": "fk-tilt-card"
+          },
+          "elements": [
+            {
+              "id": "fkcnt06",
+              "elType": "widget",
+              "widgetType": "form",
+              "settings": {
+                "form_name": "Contacto FK OFF D",
+                "form_fields": [
+                  {
+                    "_id": "fld_nombre",
+                    "custom_id": "nombre",
+                    "field_type": "text",
+                    "field_label": "Tu nombre o estudio",
+                    "placeholder": "Ej. Taller Arista",
+                    "required": "true",
+                    "width": "100"
+                  },
+                  {
+                    "_id": "fld_correo",
+                    "custom_id": "email",
+                    "field_type": "email",
+                    "field_label": "Correo electrónico",
+                    "placeholder": "artista@estudio.com",
+                    "required": "true",
+                    "width": "50"
+                  },
+                  {
+                    "_id": "fld_disciplina",
+                    "custom_id": "disciplina",
+                    "field_type": "select",
+                    "field_label": "Disciplina",
+                    "field_options": "Ilustración\nEscultura / Arte plástico\nEstudio de tatuaje\nGalería / Taller creativo",
+                    "width": "50"
+                  },
+                  {
+                    "_id": "fld_mensaje",
+                    "custom_id": "mensaje",
+                    "field_type": "textarea",
+                    "field_label": "¿Qué quieres lograr con tu plataforma?",
+                    "placeholder": "Vender obra original, lanzar prints, visor 3D, campaña en Meta Ads...",
+                    "required": "true",
+                    "rows": 4,
+                    "width": "100"
+                  }
+                ],
+                "button_text": "Solicitar diagnóstico FK OFF D",
+                "button_background_color": "#D9141C",
+                "button_text_color": "#FFFFFF",
+                "submit_actions": [
+                  "email"
+                ]
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fkftr01",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#0A0B0D",
+        "padding": {
+          "unit": "px",
+          "top": "26",
+          "right": "32",
+          "bottom": "26",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "fkftr02",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div class=\"fk-mono\" style=\"text-align:center;color:#9AF5EC;font-size:12px;\">© 2026 <strong style=\"color:#FFFFFF;\">FK OFF D</strong> • AFÓTICA — SISTEMAS WEB &amp; BRANDING • REYNALDO DANIEL DE LOERA GUERRERO</div><script>(function(){var hero=document.getElementById('fk-hero-stage'),scene=document.getElementById('fk-hero-scene');if(hero&&scene){hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-0.5,y=(e.clientY-r.top)/r.height-0.5;scene.style.setProperty('--rx',(-y*9).toFixed(2)+'deg');scene.style.setProperty('--ry',(x*12).toFixed(2)+'deg');});hero.addEventListener('mouseleave',function(){scene.style.setProperty('--rx','0deg');scene.style.setProperty('--ry','0deg');});}var cards=document.querySelectorAll('.fk-tilt-card');cards.forEach(function(c){var max=parseFloat(c.getAttribute('data-tilt')||'10');c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-0.5,y=(e.clientY-r.top)/r.height-0.5;c.style.transform='perspective(950px) rotateX('+(-y*max).toFixed(2)+'deg) rotateY('+(x*max).toFixed(2)+'deg) scale3d(1.015,1.015,1.015)';});c.addEventListener('mouseleave',function(){c.style.transform='perspective(950px) rotateX(0deg) rotateY(0deg) scale3d(1,1,1)';});});})();</script>"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "FK OFF D — Marca Personal 3D",
+  "type": "page"
+}
